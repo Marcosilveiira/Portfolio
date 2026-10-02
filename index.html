@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Marco Antonio Pimenta – Desenvolvedor Front-End & Fullstack em formação. React, JavaScript, Power BI, Python. São Paulo – SP." />
+  <meta name="keywords" content="desenvolvedor front-end, fullstack, React, JavaScript, Power BI, SQL, São Paulo" />
+  <meta property="og:title" content="Marco Antonio | Dev Portfolio" />
+  <meta property="og:description" content="Transformando dados, redes e código em soluções reais." />
+  <title>Marco Antonio | Dev Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/experience.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+  <link rel="stylesheet" href="css/skills.css" />
+  <link rel="stylesheet" href="css/certs.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/rounded.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <canvas id="codeBg" aria-hidden="true"></canvas>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Marco<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certs">Certs</a></li>
+      <li><a href="#contato" class="nav-cta">Contato</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-noise"></div>
+
+    <div class="hero-inner">
+
+      <p class="hero-sub">
+        Desenvolvedor Front-End &amp; Web Developer em formação na FIAP — com experiência real em desenvolvimento, infraestrutura corporativa e Business Intelligence na Claro Empresas.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projetos" class="btn btn-primary">
+          <span>Ver Projetos</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contato" class="btn btn-secondary">Entre em Contato</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-val" data-target="3">0</div>
+          <div class="hero-stat-lbl">Anos de experiência</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val" data-target="8">0</div>
+          <div class="hero-stat-lbl">Certificações</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val" data-target="3">0</div>
+          <div class="hero-stat-lbl">Projetos no portfólio</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="photo-glow"></div>
+      <div class="photo-plate"></div>
+      <div class="photo-ring"></div>
+      <div class="photo-frame">
+        <img src="img/marco.jpg" alt="Marco Antonio Pimenta" width="400" height="400" />
+      </div>
+      <span class="photo-chip chip-a">&lt;/&gt; Front-End</span>
+      <span class="photo-chip chip-b">FIAP · ADS</span>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SOBRE
+  ═══════════════════════════════════════════ -->
+  <section id="sobre">
+    <div class="sobre-grid">
+
+      <div class="sobre-left reveal">
+        <div class="sobre-avatar">
+          <span>MA</span>
+          <div class="avatar-ring"></div>
+          <div class="avatar-glow"></div>
+        </div>
+        <div class="sobre-info-cards">
+          <div class="info-card">
+            <span class="info-card-icon">📍</span>
+            <span>São Paulo – SP</span>
+          </div>
+          <div class="info-card">
+            <span class="info-card-icon">🎓</span>
+            <span>FIAP · ADS 2025–2027</span>
+          </div>
+          <div class="info-card">
+            <span class="info-card-icon">🌐</span>
+            <span>Inglês Avançado (CNA)</span>
+          </div>
+          <div class="info-card">
+            <span class="info-card-icon">💼</span>
+            <span>Aberto a remoto / híbrido</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sobre-right reveal">
+        <div class="section-tag">Sobre mim</div>
+        <h2 class="section-title">Dev em formação,<br>experiência real.</h2>
+        <div class="section-line"></div>
+
+        <p>
+          Sou <strong>Marco Antonio Pimenta</strong>, desenvolvedor com foco em <strong>Front-End e Web Development</strong>. Tenho 3 anos de experiência prática como Desenvolvedor &amp; Suporte de TI na AlphaTec, onde desenvolvi e mantive sistemas internos com <strong>HTML, CSS, JavaScript e APIs</strong>.
+        </p>
+        <p>
+          Atualmente atuo na <strong>Claro Empresas / HITSS Brasil</strong> como Analista de Redes, onde aplico meu lado analítico criando <strong>dashboards Power BI</strong>, integrando dados via SQL e operando infraestrutura de missão crítica — o que me deu uma visão única de como software e negócio se conectam.
+        </p>
+        <p>
+          Também ensino <strong>Power BI</strong> como professor na Superprof, o que aprimorou minha capacidade de comunicar conceitos técnicos com clareza. Busco minha próxima oportunidade na área de <strong>Desenvolvimento Front-End ou Fullstack</strong> para aprofundar meu crescimento técnico.
+        </p>
+
+        <div class="sobre-highlights">
+          <div class="highlight-item">
+            <div class="highlight-icon">⚡</div>
+            <div>
+              <div class="highlight-title">Desenvolvimento Web</div>
+              <div class="highlight-desc">HTML, CSS, JavaScript, React, APIs</div>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">📊</div>
+            <div>
+              <div class="highlight-title">Business Intelligence</div>
+              <div class="highlight-desc">Power BI, SQL, Power Query, DAX</div>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon">🏢</div>
+            <div>
+              <div class="highlight-title">Ambiente Corporativo</div>
+              <div class="highlight-desc">Claro Empresas · SAP · ITIL · Cisco Meraki</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EXPERIÊNCIA
+  ═══════════════════════════════════════════ -->
+  <section id="experiencia">
+    <div class="section-tag reveal">Trajetória</div>
+    <h2 class="section-title reveal">Experiência Profissional</h2>
+    <div class="section-line reveal"></div>
+
+    <div class="timeline">
+
+      <!-- Job 1 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="exp-header">
+            <div>
+              <div class="exp-company">Claro Empresas · HITSS Brasil</div>
+              <div class="exp-role">Analista de Redes</div>
+            </div>
+            <div class="exp-period">Jul/2025 – Presente</div>
+          </div>
+          <p class="exp-desc">
+            Atuação em infraestrutura de rede corporativa para a Claro Empresas, com forte componente em dados e BI — desenvolvendo dashboards gerenciais e integrando dados via SQL para suporte à tomada de decisão.
+          </p>
+          <ul class="exp-bullets">
+            <li>Configuração, monitoramento e suporte a ambientes de rede corporativos (Cisco Meraki, VPN, switches)</li>
+            <li>Desenvolvimento e manutenção de <strong>dashboards e relatórios em Power BI</strong> com foco gerencial e operacional</li>
+            <li>Integração de dados via <strong>SQL</strong> para processos de inteligência e análise</li>
+            <li>Operação e suporte a sistemas corporativos <strong>SAP</strong></li>
+            <li>Gestão de incidentes seguindo boas práticas de <strong>ITIL</strong></li>
+          </ul>
+          <div class="exp-tags">
+            <span>Cisco Meraki</span><span>Power BI</span><span>SQL</span><span>SAP</span><span>ITIL</span><span>VPN</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 2 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="exp-header">
+            <div>
+              <div class="exp-company">Superprof · Educação</div>
+              <div class="exp-role">Professor de Power BI</div>
+            </div>
+            <div class="exp-period">Ago/2025 – Presente</div>
+          </div>
+          <p class="exp-desc">
+            Ministro aulas particulares de Power BI para alunos iniciantes e intermediários, desenvolvendo planos de aula personalizados com projetos práticos e desafios do mundo corporativo.
+          </p>
+          <ul class="exp-bullets">
+            <li>Ensino de <strong>Power Query, modelagem de dados, relacionamentos e medidas DAX</strong></li>
+            <li>Desenvolvimento de planos de aula com exemplos práticos e projetos reais</li>
+            <li>Orientação em projetos acadêmicos e desafios de ambiente corporativo</li>
+          </ul>
+          <div class="exp-tags">
+            <span>Power BI</span><span>DAX</span><span>Power Query</span><span>Modelagem</span><span>Didática</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Job 3 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="exp-header">
+            <div>
+              <div class="exp-company">AlphaTec · Desenvolvimento de Software</div>
+              <div class="exp-role">Desenvolvedor &amp; Suporte de TI</div>
+            </div>
+            <div class="exp-period">Mar/2022 – Jul/2025</div>
+          </div>
+          <p class="exp-desc">
+            Por 3 anos desenvolvi e mantive sistemas internos com tecnologias web, realizei manutenção evolutiva de aplicações e prestei suporte técnico completo — construindo a base sólida do meu perfil dev.
+          </p>
+          <ul class="exp-bullets">
+            <li>Desenvolvimento e manutenção de sistemas internos usando <strong>HTML, CSS, JavaScript e APIs</strong></li>
+            <li>Manutenção corretiva e evolutiva de aplicações, incluindo novas funcionalidades</li>
+            <li>Suporte técnico em hardware, software, redes e sistemas operacionais</li>
+            <li>Instalação e configuração de equipamentos, gestão de acessos e incidentes</li>
+          </ul>
+          <div class="exp-results">
+            <span class="results-icon">🏆</span>
+            <p>Projetos desenvolvidos na AlphaTec contêm informações corporativas sigilosas — disponível para detalhar processos, soluções técnicas e resultados em entrevista.</p>
+          </div>
+          <div class="exp-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>APIs</span><span>Suporte TI</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PROJETOS
+  ═══════════════════════════════════════════ -->
+  <section id="projetos">
+    <div class="projects-bg" aria-hidden="true"><i></i><i></i></div>
+    <div class="section-tag reveal">Portfólio</div>
+    <h2 class="section-title reveal">Projetos</h2>
+    <div class="section-line reveal"></div>
+
+    <div class="projects-list">
+
+      <article class="project reveal">
+        <div class="carousel glass" data-carousel aria-roledescription="carrossel" aria-label="Capturas de tela de Flow Bank — Banco Digital">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+            <figure class="carousel-slide">
+              <img src="img/fintech-1.jpg" alt="Flow Bank — Banco Digital — Dashboard" loading="lazy" draggable="false" />
+              <figcaption>Dashboard</figcaption>
+            </figure>
+            <figure class="carousel-slide">
+              <img src="img/fintech-2.jpg" alt="Flow Bank — Banco Digital — Transações e resumo" loading="lazy" draggable="false" />
+              <figcaption>Transações e resumo</figcaption>
+            </figure>
+            <figure class="carousel-slide">
+              <img src="img/fintech-3.jpg" alt="Flow Bank — Banco Digital — Versão mobile" loading="lazy" draggable="false" />
+              <figcaption>Versão mobile</figcaption>
+            </figure>
+            </div>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Imagem anterior">‹</button>
+          <button class="carousel-btn next" type="button" aria-label="Próxima imagem">›</button>
+          <div class="carousel-dots" role="tablist"></div>
+        </div>
+
+        <div class="project-body glass">
+          <div class="project-label">Front-End · Fintech</div>
+          <h3 class="project-title">Flow Bank — Banco Digital</h3>
+          <p class="project-desc">Plataforma conceito de banco digital com dashboard financeiro: cartão, saldo, transações recentes, resumo do mês, ações rápidas e limite de crédito. Interface escura e premium, 100% responsiva.</p>
+          <div class="project-meta-row">
+              <span class="project-meta-item">🎯 Simular a experiência de uma fintech de alto padrão</span>
+              <span class="project-meta-item">✅ Dashboard responsivo (desktop e mobile)</span>
+          </div>
+          <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span></div>
+          <div class="project-actions">
+            <a href="https://marcosilveiira.github.io/Fintech/" target="_blank" rel="noopener" class="btn btn-primary">Ver ao vivo <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L11 1M11 1H3M11 1v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://github.com/Marcosilveiira/Fintech" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="carousel glass" data-carousel aria-roledescription="carrossel" aria-label="Capturas de tela de Refúgio — Espaço Seguro Digital">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+            <figure class="carousel-slide">
+              <img src="img/refugio-1.jpg" alt="Refúgio — Espaço Seguro Digital — Boas-vindas" loading="lazy" draggable="false" />
+              <figcaption>Boas-vindas</figcaption>
+            </figure>
+            <figure class="carousel-slide">
+              <img src="img/refugio-2.jpg" alt="Refúgio — Espaço Seguro Digital — Check-in de humor" loading="lazy" draggable="false" />
+              <figcaption>Check-in de humor</figcaption>
+            </figure>
+            <figure class="carousel-slide">
+              <img src="img/refugio-3.jpg" alt="Refúgio — Espaço Seguro Digital — Diário" loading="lazy" draggable="false" />
+              <figcaption>Diário</figcaption>
+            </figure>
+            <figure class="carousel-slide">
+              <img src="img/refugio-4.jpg" alt="Refúgio — Espaço Seguro Digital — Respiração guiada" loading="lazy" draggable="false" />
+              <figcaption>Respiração guiada</figcaption>
+            </figure>
+            </div>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Imagem anterior">‹</button>
+          <button class="carousel-btn next" type="button" aria-label="Próxima imagem">›</button>
+          <div class="carousel-dots" role="tablist"></div>
+        </div>
+
+        <div class="project-body glass">
+          <div class="project-label">Front-End · Bem-estar</div>
+          <h3 class="project-title">Refúgio — Espaço Seguro Digital</h3>
+          <p class="project-desc">Espaço acolhedor para quem passa por momentos difíceis: check-in de humor, diário emocional, respiração guiada 4-7-8 e tracker semanal. Dados salvos localmente, sem cadastro.</p>
+          <div class="project-meta-row">
+              <span class="project-meta-item">🎯 Apoio emocional com foco em acessibilidade e UX</span>
+              <span class="project-meta-item">✅ HTML, CSS e JavaScript puro</span>
+          </div>
+          <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>localStorage</span></div>
+          <div class="project-actions">
+            <a href="https://marcosilveiira.github.io/Refugio/" target="_blank" rel="noopener" class="btn btn-primary">Ver ao vivo <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L11 1M11 1H3M11 1v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://github.com/Marcosilveiira/Refugio" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="carousel glass" data-carousel aria-roledescription="carrossel" aria-label="Capturas de tela de Este Portfólio">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+            <figure class="carousel-slide">
+              <img src="img/portfolio-1.jpg" alt="Este Portfólio — Página inicial" loading="lazy" draggable="false" />
+              <figcaption>Página inicial</figcaption>
+            </figure>
+            <figure class="carousel-slide">
+              <img src="img/portfolio-2.jpg" alt="Este Portfólio — Sobre mim" loading="lazy" draggable="false" />
+              <figcaption>Sobre mim</figcaption>
+            </figure>
+            <figure class="carousel-slide">
+              <img src="img/portfolio-3.jpg" alt="Este Portfólio — Skills" loading="lazy" draggable="false" />
+              <figcaption>Skills</figcaption>
+            </figure>
+            </div>
+          </div>
+          <button class="carousel-btn prev" type="button" aria-label="Imagem anterior">‹</button>
+          <button class="carousel-btn next" type="button" aria-label="Próxima imagem">›</button>
+          <div class="carousel-dots" role="tablist"></div>
+        </div>
+
+        <div class="project-body glass">
+          <div class="project-label">Front-End · Portfólio</div>
+          <h3 class="project-title">Este Portfólio</h3>
+          <p class="project-desc">Meu portfólio pessoal, construído do zero: design system com variáveis CSS, animações on-scroll, contadores, barras de skills animadas, formulário de contato e layout totalmente responsivo.</p>
+          <div class="project-meta-row">
+              <span class="project-meta-item">🎯 Apresentar minha trajetória e projetos</span>
+              <span class="project-meta-item">✅ Zero dependências, JS puro</span>
+          </div>
+          <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsivo</span></div>
+          <div class="project-actions">
+            <a href="https://marcosilveiira.github.io/Portfolio/" target="_blank" rel="noopener" class="btn btn-primary">Ver ao vivo <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 11L11 1M11 1H3M11 1v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://github.com/Marcosilveiira/Portfolio" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════════ -->
+  <section id="skills">
+    <div class="section-tag reveal">Competências</div>
+    <h2 class="section-title reveal">Skills Técnicas</h2>
+    <div class="section-line reveal"></div>
+
+    <div class="skills-wrapper">
+
+      <div class="skills-bars reveal" id="skillsContainer">
+        <h3 class="skills-sub">Nível de proficiência</h3>
+
+        <div class="skill-item">
+          <div class="skill-name"><span>HTML5 / CSS3</span><span class="skill-pct">90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>JavaScript (ES6+)</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>React</span><span class="skill-pct">78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Power BI &amp; DAX</span><span class="skill-pct">82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>SQL</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Python</span><span class="skill-pct">70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Git / GitHub</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Redes Corporativas</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+      </div>
+
+      <div class="skills-tags-col reveal">
+        <h3 class="skills-sub">Tecnologias &amp; Ferramentas</h3>
+        <div class="tech-grid">
+          <div class="tech-card"><span class="tech-icon">⚛️</span><span>React</span></div>
+          <div class="tech-card"><span class="tech-icon">⚡</span><span>JavaScript</span></div>
+          <div class="tech-card"><span class="tech-icon">🎨</span><span>HTML / CSS</span></div>
+          <div class="tech-card"><span class="tech-icon">🐍</span><span>Python</span></div>
+          <div class="tech-card"><span class="tech-icon">📊</span><span>Power BI</span></div>
+          <div class="tech-card"><span class="tech-icon">🗄️</span><span>SQL</span></div>
+          <div class="tech-card"><span class="tech-icon">🔄</span><span>Power Query</span></div>
+          <div class="tech-card"><span class="tech-icon">🔗</span><span>APIs REST</span></div>
+          <div class="tech-card"><span class="tech-icon">🌐</span><span>Cisco Meraki</span></div>
+          <div class="tech-card"><span class="tech-icon">💼</span><span>SAP</span></div>
+          <div class="tech-card"><span class="tech-icon">☁️</span><span>AWS Lightsail</span></div>
+          <div class="tech-card"><span class="tech-icon">🐙</span><span>Git / GitHub</span></div>
+          <div class="tech-card"><span class="tech-icon">📋</span><span>Excel</span></div>
+          <div class="tech-card"><span class="tech-icon">🛡️</span><span>VPN / Redes</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CERTIFICAÇÕES
+  ═══════════════════════════════════════════ -->
+  <section id="certs">
+    <div class="section-tag reveal">Formação Complementar</div>
+    <h2 class="section-title reveal">Certificações &amp; Cursos</h2>
+    <div class="section-line reveal"></div>
+
+    <div class="certs-grid reveal">
+      <div class="cert-card">
+        <div class="cert-badge">📊</div>
+        <div class="cert-body">
+          <div class="cert-title">Modelando Dados no Power BI</div>
+          <div class="cert-issuer">Fundação Bradesco</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-badge">🗄️</div>
+        <div class="cert-body">
+          <div class="cert-title">Banco de Dados</div>
+          <div class="cert-issuer">Fundação Bradesco</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-badge">🐍</div>
+        <div class="cert-body">
+          <div class="cert-title">Python – Fundamentos</div>
+          <div class="cert-issuer">FIAP</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-badge">📋</div>
+        <div class="cert-body">
+          <div class="cert-title">Gestão de Projetos</div>
+          <div class="cert-issuer">FIAP</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-badge">☕</div>
+        <div class="cert-body">
+          <div class="cert-title">Java Fundamentos</div>
+          <div class="cert-issuer">FIAP</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-badge">🖥️</div>
+        <div class="cert-body">
+          <div class="cert-title">Lógica de Programação em Java</div>
+          <div class="cert-issuer">Alura</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-badge">☁️</div>
+        <div class="cert-body">
+          <div class="cert-title">Cloud Computing – AWS Lightsail</div>
+          <div class="cert-issuer">Alura</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-badge">🌐</div>
+        <div class="cert-body">
+          <div class="cert-title">Inglês – Avançado</div>
+          <div class="cert-issuer">CNA · 2021–2023</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTATO
+  ═══════════════════════════════════════════ -->
+  <section id="contato">
+    <div class="section-tag reveal">Vamos conversar</div>
+    <h2 class="section-title reveal">Entre em Contato</h2>
+    <div class="section-line reveal"></div>
+
+    <div class="contact-grid">
+
+      <div class="contact-left reveal">
+        <p class="contact-intro">
+          Estou aberto a oportunidades de <strong>Desenvolvimento Front-End, Fullstack e Web Developer</strong>. Se você tem um projeto ou vaga que combina com meu perfil, adoraria trocar uma ideia.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:marcosilveiira94@gmail.com" class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-item-label">E-mail</div>
+              <div class="contact-item-value">marcosilveiira94@gmail.com</div>
+            </div>
+          </a>
+          <a href="tel:+5521993928826" class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-item-label">Telefone</div>
+              <div class="contact-item-value">+55 (21) 99392-8826</div>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/marco-antonio-0145b4358" target="_blank" rel="noopener" class="contact-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-value">marco-antonio-0145b4358</div>
+            </div>
+          </a>
+          <a href="https://github.com/Marcosilveiira" target="_blank" rel="noopener" class="contact-item">
+            <div class="contact-icon">⌨️</div>
+            <div>
+              <div class="contact-item-label">GitHub</div>
+              <div class="contact-item-value">Marcosilveiira</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-right reveal">
+        <div class="contact-form">
+          <div class="form-group">
+            <input type="text" id="cf-nome" placeholder=" " required />
+            <label for="cf-nome">Seu nome</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="cf-email" placeholder=" " required />
+            <label for="cf-email">Seu e-mail</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="cf-assunto" placeholder=" " />
+            <label for="cf-assunto">Assunto</label>
+          </div>
+          <div class="form-group">
+            <textarea id="cf-msg" placeholder=" " rows="4"></textarea>
+            <label for="cf-msg">Mensagem</label>
+          </div>
+          <button class="btn btn-primary btn-full" onclick="sendEmail()">
+            <span>Enviar Mensagem</span>
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div id="form-status"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Marco<span>.</span></div>
+    <span>© 2025 Marco Antonio Pimenta · São Paulo, SP</span>
+    <div class="footer-links">
+      <a href="https://github.com/Marcosilveiira" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/marco-antonio-0145b4358" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/skills.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/codebg.js"></script>
+  <script src="js/contact.js"></script>
+
+</body>
+</html>

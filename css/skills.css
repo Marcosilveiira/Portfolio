@@ -1,0 +1,68 @@
+/* ============================================================
+   skills.css — Skills Section
+   ============================================================ */
+#skills { background: var(--bg); }
+
+.skills-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.skills-sub {
+  font-family: var(--font-head);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--white-dim);
+  margin-bottom: 1.8rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Bar skills */
+.skill-item { margin-bottom: 1.3rem; }
+.skill-name {
+  display: flex; justify-content: space-between;
+  font-size: 0.86rem; color: var(--white-dim);
+  margin-bottom: 0.45rem;
+}
+.skill-pct { color: var(--orange); font-weight: 500; font-size: 0.8rem; }
+.skill-bar {
+  height: 3px; background: var(--bg4);
+  border-radius: 2px; overflow: hidden;
+}
+.skill-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--orange), var(--orange-light));
+  border-radius: 2px;
+  width: 0;
+  transition: width 1.1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Tech grid (tag cards) */
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 0.7rem;
+}
+.tech-card {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 0.4rem;
+  background: var(--bg2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 0.6rem;
+  font-size: 0.76rem; color: var(--white-dim);
+  text-align: center;
+  transition: border-color var(--transition), color var(--transition), transform var(--transition);
+  cursor: default;
+}
+.tech-card:hover {
+  border-color: var(--border);
+  color: var(--white);
+  transform: translateY(-3px);
+}
+.tech-icon { font-size: 1.3rem; }

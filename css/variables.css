@@ -1,0 +1,37 @@
+/* ============================================================
+   variables.css — Design Tokens
+   ============================================================ */
+:root {
+  --bg:           #080808;
+  --bg2:          #0f0f0f;
+  --bg3:          #181818;
+  --bg4:          #222222;
+
+  --orange:       #FF6B1A;
+  --orange-dim:   #d95a14;
+  --orange-light: #ff8c47;
+  --orange-glow:  rgba(255, 107, 26, 0.18);
+  --orange-glow2: rgba(255, 107, 26, 0.07);
+
+  --white:        #f0ede8;
+  --white-dim:    rgba(240, 237, 232, 0.55);
+  --white-faint:  rgba(240, 237, 232, 0.08);
+
+  --border:        rgba(255, 107, 26, 0.22);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-mid:    rgba(255, 255, 255, 0.11);
+
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+
+  --transition:      0.2s ease;
+  --transition-med:  0.4s ease;
+  --transition-slow: 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow: 0 4px 32px rgba(0,0,0,0.5);
+  --shadow-orange: 0 0 24px rgba(255, 107, 26, 0.2);
+}

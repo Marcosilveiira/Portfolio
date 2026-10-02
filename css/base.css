@@ -1,0 +1,117 @@
+/* ============================================================
+   base.css — Reset & Global
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+section { padding: 5.5rem 6%; }
+
+.section-tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--orange);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+h2.section-title {
+  font-family: var(--font-head);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.section-line {
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--orange), transparent);
+  margin-bottom: 3rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.7rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition);
+  cursor: pointer;
+  border: none;
+  letter-spacing: 0.01em;
+}
+.btn-primary {
+  background: var(--orange);
+  color: #080808;
+  border: 1.5px solid var(--orange);
+}
+.btn-primary:hover {
+  background: transparent;
+  color: var(--orange);
+  box-shadow: var(--shadow-orange);
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid var(--border-mid);
+}
+.btn-secondary:hover { border-color: var(--orange); color: var(--orange); }
+.btn-full { width: 100%; justify-content: center; }
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* Footer */
+footer {
+  background: var(--bg2);
+  border-top: 1px solid var(--border-subtle);
+  padding: 2rem 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: var(--white-dim);
+}
+.footer-logo {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--white);
+}
+.footer-logo span { color: var(--orange); }
+.footer-links { display: flex; gap: 1.5rem; }
+.footer-links a { color: var(--white-dim); text-decoration: none; transition: color var(--transition); }
+.footer-links a:hover { color: var(--orange); }
+
+/* Fundo de código (muito transparente) */
+#codeBg {
+  position: fixed; inset: 0;
+  width: 100%; height: 100%;
+  opacity: 0.16;
+  pointer-events: none;
+  z-index: 0;
+}

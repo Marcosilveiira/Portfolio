@@ -1,0 +1,11 @@
+/* ============================================================
+   rounded.css — Bordas arredondadas globais
+   (complementa os --radius-* de variables.css)
+   ============================================================ */
+.btn, .nav-cta { border-radius: 100px !important; }
+.highlight-item, .timeline-content, .tech-card, .exp-results,
+.cert-card, .contact-item, .info-card { border-radius: var(--radius-md); }
+.highlight-icon, .results-icon, .cert-badge, .contact-icon { border-radius: var(--radius-sm); }
+.skill-bar, .skill-fill { border-radius: 100px; }
+.form-group input, .form-group textarea { border-radius: var(--radius-md); }
+footer { border-radius: var(--radius-lg) var(--radius-lg) 0 0; }

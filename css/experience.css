@@ -1,0 +1,95 @@
+/* ============================================================
+   experience.css — Experiência / Timeline
+   ============================================================ */
+#experiencia { background: var(--bg); }
+
+.timeline { position: relative; padding-left: 2rem; }
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 8px; bottom: 8px;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--orange), var(--border-subtle) 80%, transparent);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+}
+.timeline-dot {
+  position: absolute;
+  left: -2.4rem; top: 4px;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--orange);
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 0 3px var(--orange-glow);
+}
+
+.timeline-content {
+  background: var(--bg2);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.8rem 2rem;
+  transition: border-color var(--transition), transform var(--transition);
+}
+.timeline-content:hover {
+  border-color: var(--border);
+  transform: translateX(4px);
+}
+
+.exp-header {
+  display: flex; align-items: flex-start;
+  justify-content: space-between; gap: 1rem;
+  flex-wrap: wrap; margin-bottom: 1rem;
+}
+.exp-company {
+  font-size: 0.73rem; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--orange); font-weight: 500;
+}
+.exp-role {
+  font-family: var(--font-head);
+  font-size: 1.25rem; font-weight: 700;
+  color: var(--white); margin-top: 0.2rem;
+}
+.exp-period {
+  font-size: 0.78rem; color: var(--white-dim);
+  background: var(--bg3); border: 1px solid var(--border-subtle);
+  padding: 0.28rem 0.8rem; border-radius: 100px;
+  white-space: nowrap; flex-shrink: 0;
+}
+
+.exp-desc {
+  font-size: 0.93rem; color: var(--white-dim);
+  margin-bottom: 1.2rem; line-height: 1.7;
+}
+
+.exp-bullets { list-style: none; margin-bottom: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.exp-bullets li {
+  font-size: 0.88rem; color: var(--white-dim);
+  padding-left: 1.2rem; position: relative;
+}
+.exp-bullets li::before {
+  content: '▸'; position: absolute; left: 0;
+  color: var(--orange); font-size: 0.65rem; top: 0.28rem;
+}
+.exp-bullets li strong { color: var(--white); font-weight: 500; }
+
+.exp-results {
+  display: flex; align-items: flex-start; gap: 0.8rem;
+  background: var(--orange-glow2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.2rem;
+}
+.results-icon { font-size: 1rem; flex-shrink: 0; padding-top: 0.1rem; }
+.exp-results p { font-size: 0.85rem; color: var(--white-dim); font-style: italic; }
+
+.exp-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.exp-tags span {
+  font-size: 0.72rem;
+  background: var(--bg3); border: 1px solid var(--border-subtle);
+  color: var(--white-dim); padding: 0.22rem 0.65rem;
+  border-radius: 100px;
+}
